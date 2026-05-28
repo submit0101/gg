@@ -1,0 +1,641 @@
+Дерево директорий проекта:
+│   ├── .gradle/
+│   │   ├── 8.13/
+│   │   │   ├── checksums/
+│   │   │   ├── 📄 checksums.lock
+│   │   │   ├── 📄 md5-checksums.bin
+│   │   │   └── 📄 sha1-checksums.bin
+│   │   │   ├── executionHistory/
+│   │   │   ├── 📄 executionHistory.bin
+│   │   │   └── 📄 executionHistory.lock
+│   │   │   ├── expanded/
+│   │   │   ├── fileChanges/
+│   │   │   └── 📄 last-build.bin
+│   │   │   ├── fileHashes/
+│   │   │   ├── 📄 fileHashes.bin
+│   │   │   ├── 📄 fileHashes.lock
+│   │   │   └── 📄 resourceHashesCache.bin
+│   │   │   ├── vcsMetadata/
+│   │   └── 📄 gc.properties
+│   │   ├── buildOutputCleanup/
+│   │   ├── 📄 buildOutputCleanup.lock
+│   │   ├── 📄 cache.properties
+│   │   └── 📄 outputFiles.bin
+│   │   ├── vcs-1/
+│   │   └── 📄 gc.properties
+│   ├── 📄 config.properties
+│   └── 📄 file-system.probe
+│   ├── .idea/
+│   │   ├── caches/
+│   │   └── 📄 deviceStreaming.xml
+│   │   ├── codeStyles/
+│   │   ├── 📄 codeStyleConfig.xml
+│   │   └── 📄 Project.xml
+│   │   ├── inspectionProfiles/
+│   │   └── 📄 Project_Default.xml
+│   │   ├── modules/
+│   │       ├── app/
+│   ├── 📄 .gitignore
+│   ├── 📄 AndroidProjectSystem.xml
+│   ├── 📄 compiler.xml
+│   ├── 📄 deploymentTargetSelector.xml
+│   ├── 📄 deviceManager.xml
+│   ├── 📄 gradle.xml
+│   ├── 📄 migrations.xml
+│   ├── 📄 misc.xml
+│   ├── 📄 runConfigurations.xml
+│   └── 📄 workspace.xml
+│   ├── .kotlin/
+│       ├── sessions/
+│   ├── app/
+│   │   ├── build/
+│   │   │   ├── generated/
+│   │   │       ├── res/
+│   │   │       │   ├── pngs/
+│   │   │           ├── resValues/
+│   │   │   ├── intermediates/
+│   │   │   │   ├── aar_metadata_check/
+│   │   │   │   ├── annotation_processor_list/
+│   │   │   │   ├── apk/
+│   │   │   │   ├── apk_ide_redirect_file/
+│   │   │   │   ├── app_metadata/
+│   │   │   │   ├── assets/
+│   │   │   │   ├── compatible_screen_manifest/
+│   │   │   │   ├── compile_and_runtime_not_namespaced_r_class_jar/
+│   │   │   │   ├── compressed_assets/
+│   │   │   │   ├── data_binding_layout_info_type_merge/
+│   │   │   │   ├── data_binding_layout_info_type_package/
+│   │   │   │   ├── desugar_graph/
+│   │   │   │   ├── dex/
+│   │   │   │   ├── dex_archive_input_jar_hashes/
+│   │   │   │   ├── dex_number_of_buckets_file/
+│   │   │   │   ├── duplicate_classes_check/
+│   │   │   │   ├── external_file_lib_dex_archives/
+│   │   │   │   ├── external_libs_dex_archive/
+│   │   │   │   ├── external_libs_dex_archive_with_artifact_transforms/
+│   │   │   │   ├── incremental/
+│   │   │   │   │   ├── debug-mergeJavaRes/
+│   │   │   │   │   │   ├── zip-cache/
+│   │   │   │   │   │   ├── 📄 +77eiprVTyvcTPv7Ji5QMe10tJg=
+│   │   │   │   │   │   ├── 📄 0Ew0kW3rObjUHJ_2S64_XSCZw8s=
+│   │   │   │   │   │   ├── 📄 0I_CDif8FJDQ76TLMz2Tv+Nynos=
+│   │   │   │   │   │   ├── 📄 0Po30booLkL79fUxB+6yGMzcc2A=
+│   │   │   │   │   │   ├── 📄 1ACYKQYr+6HoSskyWMFKVE1U1Sk=
+│   │   │   │   │   │   ├── 📄 1JGKuwLZO9ItWV+Uk5r8PNhQa8o=
+│   │   │   │   │   │   ├── 📄 1wnumXUpSTj47ybU4jzgIs1Vx6A=
+│   │   │   │   │   │   ├── 📄 26Fuzo6Rg8x7NMjFmjVEclA53jU=
+│   │   │   │   │   │   ├── 📄 2VL6q0oQC9vK+ZhDe29RjybwQbc=
+│   │   │   │   │   │   ├── 📄 3WQfAlIj9uclLH6f5NOg43R8TjI=
+│   │   │   │   │   │   ├── 📄 4axQyuKaDKbTdlucX0Zg6YOlohQ=
+│   │   │   │   │   │   ├── 📄 4iuW9BNm9lIIUP0lZ2nwQclfvZ0=
+│   │   │   │   │   │   ├── 📄 5ws0j47A+jY_CzzYgw93l8Zl0aE=
+│   │   │   │   │   │   ├── 📄 6zkv6BuUBQu98QPCCBhoNtdZ17Y=
+│   │   │   │   │   │   ├── 📄 76p5VPt1KulQdW+Dzb6ej_MSrio=
+│   │   │   │   │   │   ├── 📄 7ei9WqPN3kIneugtNPIs6E8lQdM=
+│   │   │   │   │   │   ├── 📄 7sVvKD_iHpoRhWpXawbkV7o6Pjc=
+│   │   │   │   │   │   ├── 📄 aa_mM9A_upQjySbyrK2ofWT0wY8=
+│   │   │   │   │   │   ├── 📄 agU3WXjMXDH6tqaZPWHvORHs6vU=
+│   │   │   │   │   │   ├── 📄 Ax6eYJ1Zj_Ud6wy9iTrWDpY7ib0=
+│   │   │   │   │   │   ├── 📄 b9+Uamffo+dEdIbSGnlSD7WyRYA=
+│   │   │   │   │   │   ├── 📄 BFDMtdnzD0CNVq0xuO_cklxU5tU=
+│   │   │   │   │   │   ├── 📄 BRYuCMVMF3EP0DXm_LHlWX8EwuE=
+│   │   │   │   │   │   ├── 📄 bzA84CodlDMB3oPemcEpJM_k1PE=
+│   │   │   │   │   │   ├── 📄 cfviNv+mQlv57S5SMaEfUVAnw3w=
+│   │   │   │   │   │   ├── 📄 CgqvCl4rOxQKP5+7ssEtrqd0TAE=
+│   │   │   │   │   │   ├── 📄 CigLoDRkeUZIirLavFd4iwYri54=
+│   │   │   │   │   │   ├── 📄 cvJ+vJE7p2firnENvuuGydzQXpc=
+│   │   │   │   │   │   ├── 📄 dPrEWOdUjYhlcAhgHDgSH7qtes8=
+│   │   │   │   │   │   ├── 📄 draaByCwYveA4W2GEMDi5Hw_uk0=
+│   │   │   │   │   │   ├── 📄 drhtzplm0MCalK4SBSswEQ5RLOc=
+│   │   │   │   │   │   ├── 📄 DT2slhkFjqQDg9XOUcI7vI+Sw+4=
+│   │   │   │   │   │   ├── 📄 eJ3eqOsZDt7qCAL9rcjWgiqqMJs=
+│   │   │   │   │   │   ├── 📄 eonS7gX5hanO8Z9Zi9QLLqZTn1w=
+│   │   │   │   │   │   ├── 📄 eXFV53IvEkls6kOYJEWqcMQl61g=
+│   │   │   │   │   │   ├── 📄 g8PnLfiKzLhYDUFwa3ASwjQBFT4=
+│   │   │   │   │   │   ├── 📄 GJiwjV33NNkpWibchkviFGtBjqg=
+│   │   │   │   │   │   ├── 📄 gkv8EdRIk723_OSebjA_U6NnVig=
+│   │   │   │   │   │   ├── 📄 H5U9owfUleqTNKrNr6t22ZLgMt4=
+│   │   │   │   │   │   ├── 📄 I+H5uKajMbKCNZtUQLomWhvNigo=
+│   │   │   │   │   │   ├── 📄 i3gTJ8_G_QC6+_CS7dSdW+MMHKQ=
+│   │   │   │   │   │   ├── 📄 I4G1ZqP46EmCWWdvK_z60pNPbXM=
+│   │   │   │   │   │   ├── 📄 i7PBTnxPfDsb894QQ8gcRJjqrNI=
+│   │   │   │   │   │   ├── 📄 ib5BhLtxr4cLiDgX6QD+FGb3GBo=
+│   │   │   │   │   │   ├── 📄 IepUf2lu2POLrrA5b_DoBI_Lq0s=
+│   │   │   │   │   │   ├── 📄 IOcIp+j0RjHrBQOCRBZ2UOzMfNg=
+│   │   │   │   │   │   ├── 📄 iPjGH8Jz8uHJZlceZ6b67fY6qsI=
+│   │   │   │   │   │   ├── 📄 itU4PVsnkAkI5e0jCNmJRrelmqE=
+│   │   │   │   │   │   ├── 📄 JN__OSn85Mz_kOMtTIoor6qYIrs=
+│   │   │   │   │   │   ├── 📄 jQ5dsuDB25NZvPLglEhFlpn8qUw=
+│   │   │   │   │   │   ├── 📄 JS4j7CNDpzMKr6yURZpkHseuSc4=
+│   │   │   │   │   │   ├── 📄 KFGDASlbsorji0OUTK4BpA_AfOg=
+│   │   │   │   │   │   ├── 📄 KG2GQhyk+GWhdYyczqSYlHm_t6s=
+│   │   │   │   │   │   ├── 📄 KPOLqWHFq9Ax+6lLjUJ+UDM0m4Y=
+│   │   │   │   │   │   ├── 📄 lBBPoayYpHmu8BU3DESZ+RmYjM4=
+│   │   │   │   │   │   ├── 📄 lNUxTITKZVvnmaKFws8OlOBdCBY=
+│   │   │   │   │   │   ├── 📄 M4eqCCSyYv0XeG_eiIuoQXyISG0=
+│   │   │   │   │   │   ├── 📄 Ms4kbUMjxZTrzpcoDQbrLrUay3M=
+│   │   │   │   │   │   ├── 📄 MxpMassxryu4CPFs++G9nc8R+WI=
+│   │   │   │   │   │   ├── 📄 mYW5SE_DNBc5T+7OGS8RvNhPT54=
+│   │   │   │   │   │   ├── 📄 n4IXBSeW3_YIrDZv2geD+Jd+evc=
+│   │   │   │   │   │   ├── 📄 NdsTEMrROuRyHDV5sdnnV92uSOk=
+│   │   │   │   │   │   ├── 📄 nKF_YtyRlUzSo5o_etBbc96pd_s=
+│   │   │   │   │   │   ├── 📄 o+kTDP6bkwKRk0DakhCQ5oFLE9s=
+│   │   │   │   │   │   ├── 📄 ogbrF_eIqJ2qZjYM_AV5Tr_qQgA=
+│   │   │   │   │   │   ├── 📄 oJEvSj48JsCqcggdUmvWGUFTN2Y=
+│   │   │   │   │   │   ├── 📄 OjFrvaZpNiPuQ8_Zn8bXAelpYy0=
+│   │   │   │   │   │   ├── 📄 ON2DZxHYpCUldQxxKmkdnUvYFlM=
+│   │   │   │   │   │   ├── 📄 OojDpepNoWQD2GsPE1YhPtv6eGs=
+│   │   │   │   │   │   ├── 📄 p0x530ThTF+uG_67VorB68s4vUA=
+│   │   │   │   │   │   ├── 📄 QzxgufNV0aTC7Ml9HfaWOw83EZw=
+│   │   │   │   │   │   ├── 📄 q_C4eeyhr958d4eIsE9pDhIn9hw=
+│   │   │   │   │   │   ├── 📄 R3g8G1ED1C_Mmt2c2umExZCHBss=
+│   │   │   │   │   │   ├── 📄 r5GGx6Ia1qugBocgrKgCm1H61ic=
+│   │   │   │   │   │   ├── 📄 R_N4aG3iE1JQDFrqXl8+tDW3q2o=
+│   │   │   │   │   │   ├── 📄 s+pLObLL0Y2eMVPtQL5Yp_J3c8U=
+│   │   │   │   │   │   ├── 📄 S0pQgd9M7RYXQmEotjN+OC7oM4s=
+│   │   │   │   │   │   ├── 📄 Sb34+B+UKXffQuRUU9E9rw_s2ro=
+│   │   │   │   │   │   ├── 📄 ssBKWjfdmM_QBGjk7Q2n9mmjAeM=
+│   │   │   │   │   │   ├── 📄 t0bo0zwZEKSCnxor_6ZOf_JeVEE=
+│   │   │   │   │   │   ├── 📄 t6UZP3H0sJ0rI2nEPbnv+c9bjdY=
+│   │   │   │   │   │   ├── 📄 tb8OQ7QG3wbSq0AUR8aGeykDJ0k=
+│   │   │   │   │   │   ├── 📄 TE76qlJRdjyqw7miqUDOL1GF3fU=
+│   │   │   │   │   │   ├── 📄 tOiYc2qt952C7Lkha1lo0E5OQsA=
+│   │   │   │   │   │   ├── 📄 tRgpofV_GyoCSVcdhQ8K1SFPqo0=
+│   │   │   │   │   │   ├── 📄 U5aj_WZ60H6nzdM0M2YoZixoLNc=
+│   │   │   │   │   │   ├── 📄 uAeo7fV33ZkIwO3Ru6HTNlI07i8=
+│   │   │   │   │   │   ├── 📄 uFeNE8ll9iUCDVC0hEZbCkh+Ysw=
+│   │   │   │   │   │   ├── 📄 v5vRfygIW7xRutxX9PQkwyRz574=
+│   │   │   │   │   │   ├── 📄 VL3lenItILFHu+aQHv+E1pRn+6g=
+│   │   │   │   │   │   ├── 📄 VuIpnkW5sRU0GF6ik2+eGJ3n+U8=
+│   │   │   │   │   │   ├── 📄 w7neRV5pjhDcmWIBjnln5i4udnU=
+│   │   │   │   │   │   ├── 📄 wUwPzO16f1nDOFbC7XOL0b3ghxw=
+│   │   │   │   │   │   ├── 📄 WyzJNBbeKTReEZy6lhuT4EtUKp0=
+│   │   │   │   │   │   ├── 📄 X5Dcm1mAMiVpR3yIQDSjC9zDDKM=
+│   │   │   │   │   │   ├── 📄 XJmr5E6NzgAtiq8TQTm1mli21i8=
+│   │   │   │   │   │   ├── 📄 xTPgNG1Lf2V83DjV8hGAX_Y5hYs=
+│   │   │   │   │   │   ├── 📄 XvXsMynYutm0h6teXyWiwJ64iGw=
+│   │   │   │   │   │   ├── 📄 xzv12E9l_o1kmm1LHGkzn6rFMUA=
+│   │   │   │   │   │   ├── 📄 ydmiEU4yv_B_oQtk7pJ1KADvnps=
+│   │   │   │   │   │   ├── 📄 YK3LAmQeymwjDjbq5JZB2j1P9zQ=
+│   │   │   │   │   │   ├── 📄 yM4JxlukQnF40QCEDqOtw3FZwJs=
+│   │   │   │   │   │   ├── 📄 YOfvSGmDMzSXc3myx2bkekbfXRk=
+│   │   │   │   │   │   ├── 📄 YtopukQNkT3YKMxfIjKwRdSH+Y4=
+│   │   │   │   │   │   ├── 📄 yZDKKI5Kqs1BjzXeRHvyQ9x+oCw=
+│   │   │   │   │   │   ├── 📄 zenAZzVno0qUtbAVVZmUplPCQu0=
+│   │   │   │   │   │   └── 📄 _RsUSW3ICmugurBFHyZCusHo_1o=
+│   │   │   │   │   └── 📄 merge-state
+│   │   │   │   │   ├── mergeDebugAssets/
+│   │   │   │   │   └── 📄 merger.xml
+│   │   │   │   │   ├── mergeDebugJniLibFolders/
+│   │   │   │   │   └── 📄 merger.xml
+│   │   │   │   │   ├── mergeDebugShaders/
+│   │   │   │   │   └── 📄 merger.xml
+│   │   │   │       ├── packageDebug/
+│   │   │   │           ├── tmp/
+│   │   │   │   ├── java_res/
+│   │   │   │   ├── linked_resources_binary_format/
+│   │   │   │   ├── local_only_symbol_list/
+│   │   │   │   ├── manifest_merge_blame_file/
+│   │   │   │   ├── merged_java_res/
+│   │   │   │   ├── merged_jni_libs/
+│   │   │   │   ├── merged_manifest/
+│   │   │   │   ├── merged_manifests/
+│   │   │   │   ├── merged_native_libs/
+│   │   │   │   ├── merged_res/
+│   │   │   │   ├── merged_res_blame_folder/
+│   │   │   │   ├── merged_shaders/
+│   │   │   │   ├── merged_test_only_native_libs/
+│   │   │   │   ├── mixed_scope_dex_archive/
+│   │   │   │   ├── navigation_json/
+│   │   │   │   ├── nested_resources_validation_report/
+│   │   │   │   ├── packaged_manifests/
+│   │   │   │   ├── packaged_res/
+│   │   │   │   ├── project_dex_archive/
+│   │   │   │   ├── runtime_symbol_list/
+│   │   │   │   ├── signing_config_versions/
+│   │   │   │   ├── source_set_path_map/
+│   │   │   │   ├── stable_resource_ids_file/
+│   │   │   │   ├── stripped_native_libs/
+│   │   │   │   ├── sub_project_dex_archive/
+│   │   │   │   ├── symbol_list_with_package_name/
+│   │   │       ├── validate_signing_config/
+│   │   │   ├── kotlin/
+│   │   │       ├── compileDebugKotlin/
+│   │   │       │   ├── cacheable/
+│   │   │       │   │   ├── caches-jvm/
+│   │   │       │   │   │   ├── inputs/
+│   │   │       │   │   │   ├── 📄 source-to-output.tab
+│   │   │       │   │   │   ├── 📄 source-to-output.tab.keystream
+│   │   │       │   │   │   ├── 📄 source-to-output.tab.keystream.len
+│   │   │       │   │   │   ├── 📄 source-to-output.tab.len
+│   │   │       │   │   │   ├── 📄 source-to-output.tab.values
+│   │   │       │   │   │   ├── 📄 source-to-output.tab.values.at
+│   │   │       │   │   │   ├── 📄 source-to-output.tab.values.s
+│   │   │       │   │   │   ├── 📄 source-to-output.tab_i
+│   │   │       │   │   │   └── 📄 source-to-output.tab_i.len
+│   │   │       │   │   │   ├── jvm/
+│   │   │       │   │   │       ├── kotlin/
+│   │   │       │   │   │       ├── 📄 class-attributes.tab
+│   │   │       │   │   │       ├── 📄 class-attributes.tab.keystream
+│   │   │       │   │   │       ├── 📄 class-attributes.tab.keystream.len
+│   │   │       │   │   │       ├── 📄 class-attributes.tab.len
+│   │   │       │   │   │       ├── 📄 class-attributes.tab.values.at
+│   │   │       │   │   │       ├── 📄 class-attributes.tab_i
+│   │   │       │   │   │       ├── 📄 class-attributes.tab_i.len
+│   │   │       │   │   │       ├── 📄 class-fq-name-to-source.tab
+│   │   │       │   │   │       ├── 📄 class-fq-name-to-source.tab.keystream
+│   │   │       │   │   │       ├── 📄 class-fq-name-to-source.tab.keystream.len
+│   │   │       │   │   │       ├── 📄 class-fq-name-to-source.tab.len
+│   │   │       │   │   │       ├── 📄 class-fq-name-to-source.tab.values.at
+│   │   │       │   │   │       ├── 📄 class-fq-name-to-source.tab_i
+│   │   │       │   │   │       ├── 📄 class-fq-name-to-source.tab_i.len
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab.keystream
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab.keystream.len
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab.len
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab.values
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab.values.at
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab.values.s
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab_i
+│   │   │       │   │   │       ├── 📄 internal-name-to-source.tab_i.len
+│   │   │       │   │   │       ├── 📄 package-parts.tab
+│   │   │       │   │   │       ├── 📄 package-parts.tab.keystream
+│   │   │       │   │   │       ├── 📄 package-parts.tab.keystream.len
+│   │   │       │   │   │       ├── 📄 package-parts.tab.len
+│   │   │       │   │   │       ├── 📄 package-parts.tab.values.at
+│   │   │       │   │   │       ├── 📄 package-parts.tab_i
+│   │   │       │   │   │       ├── 📄 package-parts.tab_i.len
+│   │   │       │   │   │       ├── 📄 proto.tab
+│   │   │       │   │   │       ├── 📄 proto.tab.keystream
+│   │   │       │   │   │       ├── 📄 proto.tab.keystream.len
+│   │   │       │   │   │       ├── 📄 proto.tab.len
+│   │   │       │   │   │       ├── 📄 proto.tab.values
+│   │   │       │   │   │       ├── 📄 proto.tab.values.at
+│   │   │       │   │   │       ├── 📄 proto.tab.values.s
+│   │   │       │   │   │       ├── 📄 proto.tab_i
+│   │   │       │   │   │       ├── 📄 proto.tab_i.len
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab.keystream
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab.keystream.len
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab.len
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab.values
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab.values.at
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab.values.s
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab_i
+│   │   │       │   │   │       ├── 📄 source-to-classes.tab_i.len
+│   │   │       │   │   │       ├── 📄 subtypes.tab
+│   │   │       │   │   │       ├── 📄 subtypes.tab.keystream
+│   │   │       │   │   │       ├── 📄 subtypes.tab.keystream.len
+│   │   │       │   │   │       ├── 📄 subtypes.tab.len
+│   │   │       │   │   │       ├── 📄 subtypes.tab.values.at
+│   │   │       │   │   │       ├── 📄 subtypes.tab_i
+│   │   │       │   │   │       ├── 📄 subtypes.tab_i.len
+│   │   │       │   │   │       ├── 📄 supertypes.tab
+│   │   │       │   │   │       ├── 📄 supertypes.tab.keystream
+│   │   │       │   │   │       ├── 📄 supertypes.tab.keystream.len
+│   │   │       │   │   │       ├── 📄 supertypes.tab.len
+│   │   │       │   │   │       ├── 📄 supertypes.tab.values.at
+│   │   │       │   │   │       ├── 📄 supertypes.tab_i
+│   │   │       │   │   │       └── 📄 supertypes.tab_i.len
+│   │   │       │   │       ├── lookups/
+│   │   │       │   │       ├── 📄 counters.tab
+│   │   │       │   │       ├── 📄 file-to-id.tab
+│   │   │       │   │       ├── 📄 file-to-id.tab.keystream
+│   │   │       │   │       ├── 📄 file-to-id.tab.keystream.len
+│   │   │       │   │       ├── 📄 file-to-id.tab.len
+│   │   │       │   │       ├── 📄 file-to-id.tab.values.at
+│   │   │       │   │       ├── 📄 file-to-id.tab_i
+│   │   │       │   │       ├── 📄 file-to-id.tab_i.len
+│   │   │       │   │       ├── 📄 id-to-file.tab
+│   │   │       │   │       ├── 📄 id-to-file.tab.keystream
+│   │   │       │   │       ├── 📄 id-to-file.tab.keystream.len
+│   │   │       │   │       ├── 📄 id-to-file.tab.len
+│   │   │       │   │       ├── 📄 id-to-file.tab.values.at
+│   │   │       │   │       ├── 📄 id-to-file.tab_i
+│   │   │       │   │       ├── 📄 id-to-file.tab_i.len
+│   │   │       │   │       ├── 📄 lookups.tab
+│   │   │       │   │       ├── 📄 lookups.tab.keystream
+│   │   │       │   │       ├── 📄 lookups.tab.keystream.len
+│   │   │       │   │       ├── 📄 lookups.tab.len
+│   │   │       │   │       ├── 📄 lookups.tab.values
+│   │   │       │   │       ├── 📄 lookups.tab.values.at
+│   │   │       │   │       ├── 📄 lookups.tab.values.s
+│   │   │       │   │       ├── 📄 lookups.tab_i
+│   │   │       │   │       └── 📄 lookups.tab_i.len
+│   │   │       │   └── 📄 last-build.bin
+│   │   │       │   ├── classpath-snapshot/
+│   │   │       │   └── 📄 shrunk-classpath-snapshot.bin
+│   │   │           ├── local-state/
+│   │   │           └── 📄 build-history.bin
+│   │   │   ├── outputs/
+│   │   │   │   ├── apk/
+│   │   │       ├── logs/
+│   │   │       └── 📝 manifest-merger-debug-report.txt
+│   │       ├── tmp/
+│   │           ├── kotlin-classes/
+│   │   ├── src/
+│   │   │   ├── androidTest/
+│   │   │       ├── java/
+│   │   │           ├── com/
+│   │   │               ├── example/
+│   │   │                   ├── project_512/
+│   │   │                   └── 📄 ExampleInstrumentedTest.kt
+│   │   │   ├── main/
+│   │   │   │   ├── java/
+│   │   │   │       ├── com/
+│   │   │   │           ├── example/
+│   │   │   │               ├── project_512/
+│   │   │   │               │   ├── data/
+│   │   │   │               │   │   ├── mapper/
+│   │   │   │               │   │   ├── 📄 BuildingMapper.kt
+│   │   │   │               │   │   ├── 📄 CabinetMapper.kt
+│   │   │   │               │   │   ├── 📄 GroupMapper.kt
+│   │   │   │               │   │   ├── 📄 LessonMapper.kt
+│   │   │   │               │   │   ├── 📄 PositionMapper.kt
+│   │   │   │               │   │   ├── 📄 ReportMapper.kt
+│   │   │   │               │   │   ├── 📄 SubjectMapper.kt
+│   │   │   │               │   │   ├── 📄 TeacherMapper.kt
+│   │   │   │               │   │   ├── 📄 TimeSlotMapper.kt
+│   │   │   │               │   │   ├── 📄 WeekDayMapper.kt
+│   │   │   │               │   │   └── 📄 WeekTypeMapper.kt
+│   │   │   │               │   │   ├── remote/
+│   │   │   │               │   │   │   ├── Dto/
+│   │   │   │               │   │   │   │   ├── Building/
+│   │   │   │               │   │   │   │   ├── 📄 CreateBuildingDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ResponseBuildingDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ShortBuildingDto.kt
+│   │   │   │               │   │   │   │   └── 📄 UpdateBuildingDto.kt
+│   │   │   │               │   │   │   │   ├── Cabinet/
+│   │   │   │               │   │   │   │   ├── 📄 CreateCabinetDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ResponseCabinetDto.kt
+│   │   │   │               │   │   │   │   └── 📄 UpdateCabinetDto.kt
+│   │   │   │               │   │   │   │   ├── Group/
+│   │   │   │               │   │   │   │   ├── 📄 CreateGroupDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ResponseGroupDto.kt
+│   │   │   │               │   │   │   │   └── 📄 UpdateGroupDto.kt
+│   │   │   │               │   │   │   │   ├── Lesson/
+│   │   │   │               │   │   │   │   ├── 📄 ConflictCheckResultDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 CreateLessonDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ResponseLessonDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ScheduleResponseDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 StructuredLessonDto.kt
+│   │   │   │               │   │   │   │   └── 📄 UpdateLessonDto.kt
+│   │   │   │               │   │   │   │   ├── Position/
+│   │   │   │               │   │   │   │   ├── 📄 CreatePositionDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ResponsePositionDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ShortPositionDto.kt
+│   │   │   │               │   │   │   │   └── 📄 UpdatePositionDto.kt
+│   │   │   │               │   │   │   │   ├── report/
+│   │   │   │               │   │   │   │   └── 📄 ReportDtos.kt
+│   │   │   │               │   │   │   │   ├── Subject/
+│   │   │   │               │   │   │   │   ├── 📄 CreateSubjectDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ResponseSubjectDto.kt
+│   │   │   │               │   │   │   │   └── 📄 UpdateSubjectDto.kt
+│   │   │   │               │   │   │   │   ├── Teacher/
+│   │   │   │               │   │   │   │   ├── 📄 CreateTeacherDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ResponseTeacherDto.kt
+│   │   │   │               │   │   │   │   └── 📄 UpdateTeacherDto.kt
+│   │   │   │               │   │   │   │   ├── TimeSlot/
+│   │   │   │               │   │   │   │   ├── 📄 CreateTimeSlotDto.kt
+│   │   │   │               │   │   │   │   ├── 📄 ResponseTimeSlotDto.kt
+│   │   │   │               │   │   │   │   └── 📄 UpdateTimeSlotDto.kt
+│   │   │   │               │   │   │   │   ├── WeekDay/
+│   │   │   │               │   │   │   │   └── 📄 ResponseWeekDayDto.kt
+│   │   │   │               │   │   │       ├── WeekType/
+│   │   │   │               │   │   │       ├── 📄 CreateWeekTypeDto.kt
+│   │   │   │               │   │   │       ├── 📄 ResponseWeekTypeDto.kt
+│   │   │   │               │   │   │       └── 📄 UpdateWeekTypeDto.kt
+│   │   │   │               │   │   └── 📄 ApiService.kt
+│   │   │   │               │       ├── repository/
+│   │   │   │               │       ├── 📄 BuildingRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 CabinetRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 GroupRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 PositionRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 ReportRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 ScheduleRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 SubjectRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 TeacherRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 TimeSlotRepositoryImpl.kt
+│   │   │   │               │       ├── 📄 WeekDayRepositoryImpl.kt
+│   │   │   │               │       └── 📄 WeekTypeRepositoryImpl.kt
+│   │   │   │               │   ├── di/
+│   │   │   │               │   └── 📄 AppContainer.kt
+│   │   │   │               │   ├── domain/
+│   │   │   │               │   │   ├── model/
+│   │   │   │               │   │   ├── 📄 Building.kt
+│   │   │   │               │   │   ├── 📄 Cabinet.kt
+│   │   │   │               │   │   ├── 📄 ConflictResult.kt
+│   │   │   │               │   │   ├── 📄 Group.kt
+│   │   │   │               │   │   ├── 📄 Lesson.kt
+│   │   │   │               │   │   ├── 📄 Position.kt
+│   │   │   │               │   │   ├── 📄 ReportModels.kt
+│   │   │   │               │   │   ├── 📄 Schedule.kt
+│   │   │   │               │   │   ├── 📄 StructuredSlot.kt
+│   │   │   │               │   │   ├── 📄 Subject.kt
+│   │   │   │               │   │   ├── 📄 Teacher.kt
+│   │   │   │               │   │   ├── 📄 TimeSlot.kt
+│   │   │   │               │   │   ├── 📄 WeekDay.kt
+│   │   │   │               │   │   └── 📄 WeekType.kt
+│   │   │   │               │   │   ├── repository/
+│   │   │   │               │   │   ├── 📄 IBuildingRepository.kt
+│   │   │   │               │   │   ├── 📄 ICabinetRepository.kt
+│   │   │   │               │   │   ├── 📄 IGroupRepository.kt
+│   │   │   │               │   │   ├── 📄 IPositionRepository.kt
+│   │   │   │               │   │   ├── 📄 IReportRepository.kt
+│   │   │   │               │   │   ├── 📄 IScheduleRepository.kt
+│   │   │   │               │   │   ├── 📄 ISubjectRepository.kt
+│   │   │   │               │   │   ├── 📄 ITeacherRepository.kt
+│   │   │   │               │   │   ├── 📄 ITimeSlotRepository.kt
+│   │   │   │               │   │   ├── 📄 IWeekDayRepository.kt
+│   │   │   │               │   │   └── 📄 IWeekTypeRepository.kt
+│   │   │   │               │       ├── usecase/
+│   │   │   │               │       │   ├── building/
+│   │   │   │               │       │   ├── 📄 CreateBuildingUseCase.kt
+│   │   │   │               │       │   ├── 📄 DeleteBuildingUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetBuildingsUseCase.kt
+│   │   │   │               │       │   └── 📄 UpdateBuildingUseCase.kt
+│   │   │   │               │       │   ├── cabinet/
+│   │   │   │               │       │   ├── 📄 CreateCabinetUseCase.kt
+│   │   │   │               │       │   ├── 📄 DeleteCabinetUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetCabinetsUseCase.kt
+│   │   │   │               │       │   ├── 📄 SearchCabinetsUseCase.kt
+│   │   │   │               │       │   └── 📄 UpdateCabinetUseCase.kt
+│   │   │   │               │       │   ├── group/
+│   │   │   │               │       │   ├── 📄 CreateGroupUseCase.kt
+│   │   │   │               │       │   ├── 📄 DeleteGroupUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetGroupsUseCase.kt
+│   │   │   │               │       │   └── 📄 UpdateGroupUseCase.kt
+│   │   │   │               │       │   ├── position/
+│   │   │   │               │       │   ├── 📄 CreatePositionUseCase.kt
+│   │   │   │               │       │   ├── 📄 DeletePositionUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetPositionsUseCase.kt
+│   │   │   │               │       │   └── 📄 UpdatePositionUseCase.kt
+│   │   │   │               │       │   ├── report/
+│   │   │   │               │       │   ├── 📄 GetAvailableCabinetsUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetCabinetScheduleReportUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetCabinetUsageReportUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetGroupUsageReportUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetTeacherScheduleReportUseCase.kt
+│   │   │   │               │       │   └── 📄 GetTeacherUsageReportUseCase.kt
+│   │   │   │               │       │   ├── schedule/
+│   │   │   │               │       │   ├── 📄 CheckConflictUseCase.kt
+│   │   │   │               │       │   ├── 📄 CreateLessonUseCase.kt
+│   │   │   │               │       │   ├── 📄 DeleteLessonUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetScheduleUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetTeacherScheduleUseCase.kt
+│   │   │   │               │       │   └── 📄 UpdateLessonUseCase.kt
+│   │   │   │               │       │   ├── subject/
+│   │   │   │               │       │   ├── 📄 CreateSubjectUseCase.kt
+│   │   │   │               │       │   ├── 📄 DeleteSubjectUseCase.kt
+│   │   │   │               │       │   ├── 📄 getSubjectsUseCase.kt
+│   │   │   │               │       │   └── 📄 UpdateSubjectUseCase.kt
+│   │   │   │               │       │   ├── teacher/
+│   │   │   │               │       │   ├── 📄 CreateTeacherUseCase.kt
+│   │   │   │               │       │   ├── 📄 DeleteTeacherUseCase.kt.kt
+│   │   │   │               │       │   ├── 📄 GetTeacherByIdUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetTeachersUseCase.kt
+│   │   │   │               │       │   ├── 📄 SearchTeachersUseCase.kt
+│   │   │   │               │       │   └── 📄 UpdateTeacherUseCase.kt
+│   │   │   │               │       │   ├── timeslot/
+│   │   │   │               │       │   ├── 📄 CreateTimeSlotUseCase.kt
+│   │   │   │               │       │   ├── 📄 DeleteTimeSlotUseCase.kt
+│   │   │   │               │       │   ├── 📄 GetTimeSlotUseCase.kt
+│   │   │   │               │       │   └── 📄 UpdateTimeSlotUseCase.kt
+│   │   │   │               │       │   ├── weekday/
+│   │   │   │               │       │   └── 📄 GetWeekDaysShortUseCase.kt
+│   │   │   │               │           ├── weektype/
+│   │   │   │               │           ├── 📄 CreateWeekTypeUseCase.kt
+│   │   │   │               │           ├── 📄 DeleteWeekTypeUseCase.kt
+│   │   │   │               │           ├── 📄 GetWeekTypesUseCase.kt
+│   │   │   │               │           └── 📄 UpdateWeekTypeUseCase.kt
+│   │   │   │               │   ├── presentation/
+│   │   │   │               │   │   ├── building/
+│   │   │   │               │   │   ├── 📄 BuildingCard.kt
+│   │   │   │               │   │   ├── 📄 BuildingDialogs.kt
+│   │   │   │               │   │   ├── 📄 BuildingScreen.kt
+│   │   │   │               │   │   └── 📄 ViewModel.kt
+│   │   │   │               │   │   ├── cabinet/
+│   │   │   │               │   │   ├── 📄 CabinetCard.kt
+│   │   │   │               │   │   ├── 📄 CabinetDialogs.kt
+│   │   │   │               │   │   ├── 📄 CabinetScreen.kt
+│   │   │   │               │   │   ├── 📄 SearchCabinetPanel.kt
+│   │   │   │               │   │   └── 📄 ViewModel.kt
+│   │   │   │               │   │   ├── group/
+│   │   │   │               │   │   ├── 📄 GroupCard.kt
+│   │   │   │               │   │   ├── 📄 GroupDialogs.kt
+│   │   │   │               │   │   ├── 📄 GroupScreen.kt
+│   │   │   │               │   │   └── 📄 ViewModel.kt
+│   │   │   │               │   │   ├── MainScreen/
+│   │   │   │               │   │   └── 📄 MainScreen.kt
+│   │   │   │               │   │   ├── positon/
+│   │   │   │               │   │   ├── 📄 PositionCard.kt
+│   │   │   │               │   │   ├── 📄 PositionDialogs.kt
+│   │   │   │               │   │   ├── 📄 PositionScreen.kt
+│   │   │   │               │   │   └── 📄 ViewModel.kt
+│   │   │   │               │   │   ├── report/
+│   │   │   │               │   │   │   ├── components/
+│   │   │   │               │   │   │   ├── 📄 ReportCharts.kt
+│   │   │   │               │   │   │   └── 📄 ReportComponents.kt
+│   │   │   │               │   │   ├── 📄 ReportScreen.kt
+│   │   │   │               │   │   └── 📄 ReportViewModel.kt
+│   │   │   │               │   │   ├── schedule/
+│   │   │   │               │   │   │   ├── components/
+│   │   │   │               │   │   │   ├── 📄 ScheduleCards.kt
+│   │   │   │               │   │   │   ├── 📄 ScheduleControls.kt
+│   │   │   │               │   │   │   ├── 📄 ScheduleFilters.kt
+│   │   │   │               │   │   │   ├── 📄 ScheduleGrid.kt
+│   │   │   │               │   │   │   └── 📄 ScheduleModals.kt
+│   │   │   │               │   │   ├── 📄 ScheduleScreen.kt
+│   │   │   │               │   │   └── 📄 ScheduleViewModel.kt
+│   │   │   │               │   │   ├── subject/
+│   │   │   │               │   │   ├── 📄 SubjectCard.kt
+│   │   │   │               │   │   ├── 📄 SubjectDialogs.kt
+│   │   │   │               │   │   ├── 📄 SubjectScreen.kt
+│   │   │   │               │   │   └── 📄 SubjectViewModel.kt
+│   │   │   │               │   │   ├── teacher/
+│   │   │   │               │   │   ├── 📄 SearchPanel.kt
+│   │   │   │               │   │   ├── 📄 TeacherCard.kt
+│   │   │   │               │   │   ├── 📄 TeacherDialogs.kt
+│   │   │   │               │   │   ├── 📄 TeacherScreen.kt
+│   │   │   │               │   │   └── 📄 ViewModel.kt
+│   │   │   │               │   │   ├── timeslot/
+│   │   │   │               │   │   ├── 📄 TimeSlotCard.kt
+│   │   │   │               │   │   ├── 📄 TimeSlotDialogs.kt
+│   │   │   │               │   │   ├── 📄 TimeSlotScreen.kt
+│   │   │   │               │   │   └── 📄 ViewModel.kt
+│   │   │   │               │   │   ├── util/
+│   │   │   │               │   │   ├── 📄 ContextExt.kt
+│   │   │   │               │   │   ├── 📄 ExcelExporter.kt
+│   │   │   │               │   │   ├── 📄 PdfExporter.kt
+│   │   │   │               │   │   ├── 📄 ScheduleExporter.kt
+│   │   │   │               │   │   └── 📄 validationname.kt
+│   │   │   │               │       ├── weektype/
+│   │   │   │               │       ├── 📄 ViewModel.kt
+│   │   │   │               │       ├── 📄 WeekTypeCard.kt
+│   │   │   │               │       ├── 📄 WeekTypeDialogs.kt
+│   │   │   │               │       └── 📄 WeekTypeScreen.kt
+│   │   │   │               │   ├── ui/
+│   │   │   │               │       ├── theme/
+│   │   │   │               │       ├── 📄 Color.kt
+│   │   │   │               │       ├── 📄 Theme.kt
+│   │   │   │               │       └── 📄 Type.kt
+│   │   │   │               ├── 📄 MainApplication.kt
+│   │   │   │               └── 📄 SubjectActivity.kt
+│   │   │   │   ├── res/
+│   │   │   │   │   ├── drawable/
+│   │   │   │   │   ├── 📄 ic_launcher_background.xml
+│   │   │   │   │   └── 📄 ic_launcher_foreground.xml
+│   │   │   │   │   ├── mipmap-anydpi/
+│   │   │   │   │   ├── 📄 ic_launcher.xml
+│   │   │   │   │   └── 📄 ic_launcher_round.xml
+│   │   │   │   │   ├── mipmap-hdpi/
+│   │   │   │   │   ├── 📄 ic_launcher.webp
+│   │   │   │   │   └── 📄 ic_launcher_round.webp
+│   │   │   │   │   ├── mipmap-mdpi/
+│   │   │   │   │   ├── 📄 ic_launcher.webp
+│   │   │   │   │   └── 📄 ic_launcher_round.webp
+│   │   │   │   │   ├── mipmap-xhdpi/
+│   │   │   │   │   ├── 📄 ic_launcher.webp
+│   │   │   │   │   └── 📄 ic_launcher_round.webp
+│   │   │   │   │   ├── mipmap-xxhdpi/
+│   │   │   │   │   ├── 📄 ic_launcher.webp
+│   │   │   │   │   └── 📄 ic_launcher_round.webp
+│   │   │   │   │   ├── mipmap-xxxhdpi/
+│   │   │   │   │   ├── 📄 ic_launcher.webp
+│   │   │   │   │   └── 📄 ic_launcher_round.webp
+│   │   │   │   │   ├── values/
+│   │   │   │   │   ├── 📄 colors.xml
+│   │   │   │   │   ├── 📄 strings.xml
+│   │   │   │   │   └── 📄 themes.xml
+│   │   │   │       ├── xml/
+│   │   │   │       ├── 📄 backup_rules.xml
+│   │   │   │       ├── 📄 data_extraction_rules.xml
+│   │   │   │       └── 📄 provider_paths.xml
+│   │   │   └── 📄 AndroidManifest.xml
+│   │       ├── test/
+│   │           ├── java/
+│   │               ├── com/
+│   │                   ├── example/
+│   │                       ├── project_512/
+│   │                       └── 📄 ExampleUnitTest.kt
+│   ├── 📄 .gitignore
+│   ├── 📄 build.gradle.kts
+│   └── 📄 proguard-rules.pro
+│   ├── build/
+│       ├── reports/
+│           ├── problems/
+│           └── 📄 problems-report.html
+│   ├── gradle/
+│   │   ├── wrapper/
+│   │   ├── 📄 gradle-wrapper.jar
+│   │   └── 📄 gradle-wrapper.properties
+│   └── 📄 libs.versions.toml
+├── 📄 .gitignore
+├── 📄 build.gradle.kts
+├── 📝 directory_tree.txt
+├── 📄 gradle.properties
+├── 📄 gradlew
+├── 📄 gradlew.bat
+├── 📄 local.properties
+└── 📄 settings.gradle.kts
+
